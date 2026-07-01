@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "copomex-py-client"
+version = "0.1.0"
+description = "Cliente Python para la API de Copomex — códigos postales de México"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+keywords = ["copomex", "codigo postal", "mexico", "postal code", "api client"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = [
+    "requests>=2.28",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7",
+    "responses>=0.25",
+]
+
+[project.urls]
+Homepage = "https://copomex.com"
+Documentation = "https://docs.copomex.com/libraries/python"
+Repository = "https://github.com/multiservicios-web/copomex-py-client"
+"Bug Tracker" = "https://github.com/multiservicios-web/copomex-py-client/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
